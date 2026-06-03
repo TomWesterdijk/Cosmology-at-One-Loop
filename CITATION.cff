@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this notebook, please cite the accompanying paper."
+title: "Triangle Correlator Mathematica Notebook"
+type: software
+authors:
+  - family-names: Pimentel
+    given-names: Guilherme L.
+  - family-names: Westerdijk
+    given-names: Tom
+repository-code: "https://github.com/TomWesterdijk/Cosmology-at-One-Loop"
+preferred-citation:
+  type: article
+  title: "On Cosmological Correlators at One Loop"
+  authors:
+    - family-names: Pimentel
+      given-names: Guilherme L.
+    - family-names: Westerdijk
+      given-names: Tom
+  year: 2026
+  month: 1
+  identifiers:
+    - type: other
+      value: "arXiv:2601.00952"
+      description: "arXiv preprint"
+  notes: "arXiv:2601.00952 [hep-th]"
